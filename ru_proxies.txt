@@ -1,16 +1,13 @@
 hy2://d62s7ghfehm742us@derfderf.ru:12824?sni=derfderf.ru#DE
 hysteria2://48818046-00b5-4576-bbe8-d2971fe0f844@201.24.117.111:443?insecure=1#%5BOpenRay%5D%20%F0%9F%87%A7%F0%9F%87%B7BR-31
 hysteria2://653m8mmiy7048p0f@social.klipp.su:443?sni=social.klipp.su&obfs=salamander&obfs-password=3sv5vpdl9xr84lyb#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF
-hysteria2://6972bdba-42a2-4b5c-8250-ef75f01a933d@94.183.195.241:8453?sni=eu71.cdn77.icu&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-hysteria2://6972bdba-42a2-4b5c-8250-ef75f01a933d@94.183.195.241:8454?sni=as18.cdn77.icu&alpn=h3#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B%2ACIDR%5D
-hysteria2://6972bdba-42a2-4b5c-8250-ef75f01a933d@94.183.195.241:8455?sni=eu36.cdn77.icu&alpn=h3#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B%2ACIDR%5D
 hysteria2://6da2c981-8c77-4340-bda3-93399b7aea26@store.blog-forme.ru:443/#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF
-hysteria2://84061c08-bb5f-4b24-9026-59005d62c13a@94.228.126.146:443?sni=poery.1nm.uk#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://BWAFlp8g53@hys28.wba-pn.ru:443?insecure=1#[✅]
 hysteria2://CnVfXXvMzh@hys13.wba-pn.ru:443?insecure=1&sni=hys13.wba-pn.ru#[✅]
 hysteria2://EkF2Yw0Lc7@hys34.wba-pn.ru:443?insecure=1&sni=hys34.wba-pn.ru#[✅]
 hysteria2://GSPOBvG-ZwYcBFMr0ekFGO_Zga3wK6v_@hy2-latvia2.unlimited-access.ru:443?sni=hy2-latvia2.unlimited-access.ru#🇱🇻
 hysteria2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443#Rose%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20HYSTERIA2%20%7C%202860
 hysteria2://OD6gGbGU9a@hys26.wba-pn.ru:443?sni=hys26.wba-pn.ru#[✅]
+hysteria2://e5d92bb5-e2d1-4671-b548-ad7ba10fcf4b@37.9.4.177:443?sni=kk.devmedia.online&obfs=salamander&obfs-password=YiGWDAo6NXCxNhkYOyqtuHyhsTOeBkei#0596
 hysteria2://oCYFcbOo8s@hys22.wba-pn.ru:443?sni=hys22.wba-pn.ru#[✅]
 hysteria2://wrSuBorIlf@hys9.wba-pn.ru:443?insecure=1#[✅]
