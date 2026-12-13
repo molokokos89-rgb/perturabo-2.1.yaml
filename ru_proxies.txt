@@ -1,4 +1,5 @@
-hysteria2://1028c3c4285a.ba256f2ad3bf32bb@201.24.112.77:500?security=tls&obfs=salamander&obfs-password=03746726cde807abcdd8a9ec7865afab&insecure=0&sni=hy2.milyvpn.com#\ud83c\uddf7\ud83c\uddfa
+hy2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?insecure=1&sni=www.godotengine.org#[✅]
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.83.219:443?sni=www.godotengine.org&pinSHA256=70%3A11%3AD3%3AD0%3AD2%3AD1%3AF2%3A28%3A54%3A4F%3AFD%3A92%3AC1%3A4F%3A0D%3AC4%3AD0%3A11%3AA1%3AA3%3A68%3A2D%3A85%3AA7%3A1B%3A91%3A3D%3A16%3A1F%3AD4%3A1A%3A61#[🇩🇪
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@guide.blog-forme.ru:443#@OutlineReleasedKey
 hysteria2://98dbcab7-e4e4-482e-bdf2-8da003bf11d4@berlin.stopurban.ru:443?alpn=h3&security=tls&sni=berlin.stopurban.ru#%F0%9F%87%A9%F0%9F%87%AA%20t.me/rghoddoosi%20%D8%B1%D8%B3%D9%88%D9%84%20%D9%82%D8%AF%D9%88%D8%B3%DB%8C%20-%2083
 hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@hy2.u-xo.ru:25443/?sni=hy2.u-xo.ru#%F0%9F%87%B7%F0%9F%87%BA%20%5BHY%5D%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231210%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
@@ -10,5 +11,6 @@ hysteria2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?security=tls&i
 hysteria2://OD6gGbGU9a@hys26.wba-pn.ru:443?sni=hys26.wba-pn.ru#[✅]
 hysteria2://WFcdgINQpD@45.144.176.9:4443?fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20t.me/rghoddoosi%20%D8%B1%D8%B3%D9%88%D9%84%20%D9%82%D8%AF%D9%88%D8%B3%DB%8C%20-%2083
 hysteria2://d62s7ghfehm742us@derfderf.ru:12824?security=tls&sni=derfderf.ru#@V2ray_Collector
+hysteria2://e5100f88-397d-438e-9416-6aff457ff754@178.249.68.114:443?sni=node2.transvideoshub.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
 hysteria2://oCYFcbOo8s@hys22.wba-pn.ru:443?sni=hys22.wba-pn.ru#🇳🇱
 hysteria2://wrSuBorIlf@hys9.wba-pn.ru:443?insecure=1#🇳🇱
