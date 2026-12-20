@@ -140,6 +140,7 @@ vless://ca1c6afd-ec5c-4784-a1c8-9730b9b8d745@u9.0k0.ccwu.cc:443?encryption=none&
 vless://cf9b375b-0eff-4762-b312-1ed73c051940@cf.meiqiu816.top:2083?encryption=none&security=tls&sni=cf.meiqiu816.top&fp=chrome&type=ws&host=cf.meiqiu816.top&path=%2Fcfws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://ed809ef1-338d-4355-b9e8-2de0e522202f@170.114.45.239:2095?security=none&sni=render.com&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=%2F#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://f49f19c4-2c6c-42c7-8e28-89110daf3198@179.69.116.216:2083?security=none&fp=&type=grpc&serviceName=service-b8141146c0a9&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+hy2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443/#🇺🇸9@exclavevpn
 hy2://96c05d38-f509-4968-8970-4a11918983ec@132.243.167.204:443?sni=ch.alderfield.apruxdomain.xyz#CH
 hy2://HowdyHysteria2023w0W@51.15.19.206:8443?obfs=salamander&obfs-password=HysteriaHowdy&insecure=1&sni=hysteria.udpgw.co#Notorgames_0
 hy2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?obfs=salamander&obfs-password=HysteriaHowdy&insecure=1&sni=sni-here.com%2523#Notorgames_0
@@ -290,8 +291,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.179:8
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.180:8080?type=tcp&headerType=none#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-199
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.181:8080#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-41
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.182:8080#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-28
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.183:8080#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-32
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.184:8080#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-33
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.185:8080#@V2rayng_Fast
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8080#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-222
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.187:8080#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-49
@@ -340,7 +339,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:80
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNBQDgyLjM4LjMxLjE2NTo0NDM=#%5BOpenRay%5D%20%F0%9F%87%AC%F0%9F%87%A7GB-182
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=@108.181.121.170:443#%F0%9F%87%AA%F0%9F%87%B8%5Bwww.v2nodes.com%5D%20ss-ES-1443...
 ss://Y2hhY2hhMjAtaWV0Zjphc2QxMjM0NTY@103.149.183.113:8388#%5BOpenRay%5D%20%F0%9F%87%AD%F0%9F%87%B0HK-65
-ss://Y2hhY2hhMjAtaWV0Zjphc2QxMjM0NTY@103.149.183.12:8388#%5BOpenRay%5D%20%F0%9F%87%AD%F0%9F%87%B0HK-162
 ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ==@82.38.31.46:8080#@V2rayNGVPN > کانفیگ رایگان
 ss://YWVzLTEyOC1jZmI6c2hhZG93c29ja3M=@109.201.152.181:443#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-147
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443#@V2rayNGVPN > کانفیگ رایگان
@@ -348,3 +346,5 @@ ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.9:443#%5BOpenRay%5D%20%F0%9F%87
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#@appsooner کانال تلگرام 🕊️
 ss://YWVzLTI1Ni1jZmI6MTIzNCFAIyQ=@49.254.204.134:1774#%5BOpenRay%5D%20%F0%9F%87%B0%F0%9F%87%B7KR-7
 ss://YWVzLTI1Ni1jZmI6MzdaNFRGQ1loZnhjcGM5UQ==@195.238.126.20:9086#%5BOpenRay%5D%20%F0%9F%87%B1%F0%9F%87%B9LT-58
+ss://YWVzLTI1Ni1jZmI6OWVlSjJmd25aQTVGeGd6OA@213.183.63.60:9028#%5BOpenRay%5D%20%F0%9F%87%A7%F0%9F%87%ACBG-7
+ss://YWVzLTI1Ni1jZmI6Qk5tQVhYeEFIWXBUUmR6dQ==@5.188.181.201:9020#%5BOpenRay%5D%20%F0%9F%87%AA%F0%9F%87%B8ES-28
