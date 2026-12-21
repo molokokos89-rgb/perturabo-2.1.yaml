@@ -155,6 +155,7 @@ hy2://96c05d38-f509-4968-8970-4a11918983ec@132.243.167.204:443?sni=ch.alderfield
 hy2://a297506d-7144-40dd-95a8-8f36294ca7ba@201.58.184.209:443?sni=de.alderfield.apruxdomain.xyz#DE
 hy2://aeMYG6D9j9a9WwKELztMbmoo@107.174.40.74:443?auth=aeMYG6D9j9a9WwKELztMbmoo&insecure=1&sni=www.microsoft.com#🇺🇸238789
 hy2://capadm258b1ab7@95.216.27.15:443?sni=vpn.local&obfs=salamander&obfs-password=RdUhzis2KPCYxV3y#%F0%9F%AA%9412%40oneclickvpnkeys
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#%F0%9F%8C%80%20CYBERPORTAL%20%7C%20White%20Keys%20%23608%20t.me%2Frjsxrd
 hy2://elysia-hy2-d2d1618c91fa@15.135.59.216:443?insecure=1&sni=bing.com#AU
 hy2://f5d3b0f1-3b46-4d59-ba42-21de9c4b5171@sing-vlh.w-mebel.pro:443?sni=hy-direct-sg.w-mebel.pro#%5BOpenRay%5D%20%F0%9F%8C%90XX-2054
 hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@vpn-sg-001.fastervpn.world:443?insecure=1#hysteria2-1874689802
@@ -207,7 +208,6 @@ hysteria2://76kyzc055ahiyfzy@assets.gateway-stream.com:52008?security=tls&obfs=s
 hysteria2://76kyzc055ahiyfzy@assets.gateway-stream.com:52024?security=tls&obfs=salamander&alpn=h3&obfs-password=t72hzzenktxmrvgu&insecure=0&sni=assets.gateway-stream.com#
 hysteria2://76kyzc055ahiyfzy@assets.gateway-stream.com:52064?security=tls&obfs=salamander&alpn=h3&obfs-password=bs5yf8xwmyqafwy4&insecure=0&sni=assets.gateway-stream.com#
 hysteria2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443?sni=www.bing.com&path=%2f&allow_insecure=1
-hysteria2://7e3b4184-f063-4625-8686-9f7ff82818b5@ee.chick-chirik.com:443/?sni=nl.chick-chirik.com&fm=%7B%22quicParams%22%3A%7B%22debug%22%3Afalse%2C%22congestion%22%3A%22bbr%22%7D%7D#🇸🇨
 hysteria2://7f4686f2-2a5e-4eb7-971e-0b7404a742f1@77.73.70.123:443?sni=ru5.rapiragroup.top&alpn=h3#🇫🇮
 hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@50.7.192.100:443?security=tls&insecure=0&sni=cdn.cloudapp.info#%F0%9F%87%B3%F0%9F%87%B1%F0%9F%95%8A%E2%99%A5%EF%B8%8F%F0%9F%8F%B4%20%2310%20t.me%2Frjsxrd
 hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@64.188.83.213:443?sni=roast.cloudapp.info#0027
@@ -246,7 +246,6 @@ hysteria2://ca60984f-b1f0-4073-bd33-4c75168f749a@82.40.63.138:443?insecure=1&sni
 hysteria2://cdfb74db-f288-4271-960d-6d31c4ef75cc@tomsk.gosgenarchive.com:8443?security=tls&obfs=salamander&alpn=h3&obfs-password=x9KvL2mP4nC72H3w&insecure=0&sni=tomsk.gosgenarchive.com#
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443/?sni=dc1.evilnet.lat#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?#%40OutlineReleasedKey%20%232
 hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF
 hysteria2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF
 hysteria2://elknam6l7izf3z71@assets.gateway-stream.com:52002?security=tls&obfs=salamander&obfs-password=ielzukpwth087afx&insecure=0&sni=assets.gateway-stream.com#
@@ -336,7 +335,6 @@ ss://06e4425e-a8cb-4b63-929f-2105604ab0a9@185.16.110.107:443/?type=ws&encryption
 ss://06e4425e-a8cb-4b63-929f-2105604ab0a9@198.62.62.54:443/?type=ws&encryption=none&flow=&host=dse.bgm2024.us.kg&path=%2F%3Fed%3D2560&security=tls&sni=dse.bgm2024.us.kg#%40Hope_Net-join-us-on-Telegram
 ss://06e4425e-a8cb-4b63-929f-2105604ab0a9@206.238.236.156:443/?type=ws&encryption=none&flow=&host=dsb.ylks.us.kg&path=%2F%3Fed%3D2560&security=tls&sni=dsb.ylks.us.kg#%40Hope_Net-join-us-on-Telegram
 ss://06e4425e-a8cb-4b63-929f-2105604ab0a9@212.183.88.162:443/?type=ws&encryption=none&flow=&host=vz.bgm2024.us.kg#%40Hope_Net-join-us-on-Telegram
-ss://06e4425e-a8cb-4b63-929f-2105604ab0a9@45.67.215.218:443/?type=ws&encryption=none&flow=&host=dse.bgm2024.us.kg&path=%2F%3Fed%3D2560&security=tls&sni=dse.bgm2024.us.kg#%40Hope_Net-join-us-on-Telegram
 ss://06e4425e-a8cb-4b63-929f-2105604ab0a9@69.84.182.104:443/?type=ws&encryption=none&flow=&host=dse.bgm2024.us.kg&path=%2F%3Fed%3D2560&security=tls&sni=dse.bgm2024.us.kg#%40Hope_Net-join-us-on-Telegram
 ss://075a365b-b0c7-4ba3-b5a6-597850c223f9@104.16.3.35:8880/?type=ws&encryption=none&flow=&host=sinaazizpor.wapgiz.workers.dev#%40Hope_Net-join-us-on-Telegram
 ss://075b9690-f1cc-4d0c-aa1e-f80f07f09815@104.21.69.50:443/?type=ws&encryption=none&flow=&host=4o.191292.xyz&security=tls&sni=4o.191292.xyz&fp=chrome#%40Hope_Net-join-us-on-Telegram
@@ -344,7 +342,9 @@ ss://0789a06d-a61a-470d-b182-33926b1aa21f@172.66.44.135:443/?type=ws&encryption=
 ss://0792bb58-36ac-451e-a629-e363e53da93b@104.21.18.38:443/?type=ws&encryption=none&flow=&host=kafka.eula.cloudns.org&path=%2F%3Fed%3D2048&security=tls&sni=kafka.eula.cloudns.org&alpn=http%2F1.1&fp=random#%40Hope_Net-join-us-on-Telegram
 ss://0792bb58-36ac-451e-a629-e363e53da93b@172.67.180.67:443/?type=ws&encryption=none&flow=&host=kafka.eula.cloudns.org&path=%2FTelegram%40V2ray_Alpha%2F%3Fed%3D2048&security=tls&sni=kafka.eula.cloudns.org&alpn=http%2F1.1&fp=random#%40Hope_Net-join-us-on-Telegram
 ss://081efe27-f6b8-4f60-aedb-3c9effe9c67d@poe.com:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=1&host=80bab3a2.gon-7ye.pages.dev&type=ws&allowInsecure=1&sni=80bab3a2.gon-7ye.pages.dev#US🇺🇸
+ss://08af031d-a1a8-4e1c-be3b-f99c89d428b3@13.143.184.179:443?security=reality&encryption=none&pbk=KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw&headerType=&fp=randomized&type=tcp&flow=xtls-rprx-vision&sni=assets-sh-8.worlds-aii-agents.com&sid=c1f4f0440051d708#REALITY|US🇺🇸
 ss://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-7.worlds-aii-agents.com:443?security=reality&encryption=none&pbk=GnIV0KVHckubDw_zB4XSHByKPfH6sj_ojBmCYtF-KGk&headerType=&fp=randomized&type=tcp&flow=xtls-rprx-vision&sni=assets-sh-7.worlds-aii-agents.com&sid=05c64cfb7602db7f#REALITY|US🇺🇸
 ss://094af2f8-b421-4d0c-a96c-00625147a30c@63.141.128.13:8080/?type=ws&encryption=none&flow=&path=%2FJoin-ZEDMODEON-ZEDMODEON-ZEDMODEON-bia-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20%F0%9F%94%93%20VLESS%20%7C%20%40jiedianf%20%5B4%5D
 ss://0954c6d7-f4a7-44ff-9a78-1939f9ba43d4@104.26.12.54:443/?type=ws&encryption=none&flow=&host=server20.aibox.tv&path=%2FTG-AiLuMao%2F&security=tls&sni=server20.aibox.tv&alpn=h3%2Ch2%2Chttp%2F1.1&fp=chrome#%40Hope_Net-join-us-on-Telegram
 ss://0954c6d7-f4a7-44ff-9a78-1939f9ba43d4@108.162.194.137:443/?type=ws&encryption=none&flow=&host=server20.aibox.tv&path=%2FTG-AiLuMao%2F&security=tls&sni=server20.aibox.tv&alpn=h3%2Ch2%2Chttp%2F1.1&fp=chrome#%40Hope_Net-join-us-on-Telegram
+ss://0970324b-8c61-4ae7-8c3f-385a6f1e17e4@79.133.110.101:81/?type=ws&encryption=none&host=vpn47.cc.cd&path=%2F&security=tls&sni=vpn47.cc.cd&fp=chrome#%F0%9F%91%89%F0%9F%86%94%40v2ray_configs_pool%F0%9F%93%A1%F0%9F%87%BA%F0%9F%87%B8%C2%AE%EF%B8%8FUnited%20States%C2%A9%EF%B8%8FSecaucus%F0%9F%85%BF%EF%B8%8Fping%3A100ms
