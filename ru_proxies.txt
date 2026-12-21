@@ -1,9 +1,8 @@
 hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?#0103
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AADE_62%7C490KB%2Fs%7CA001-260618%20%5B1456daaada6e%5D
 hysteria2://48139d20-931e-4e2b-83f5-8ea97d226c18@aestheticperforator.ru:8443?sni=aestheticperforator.ru&insecure=0&allowInsecure=0#%F0%9F%87%B8%F0%9F%87%AA%E7%91%9E%E5%85%B8%20baidu365.org%2013.26MB%2Fs
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@guide.blog-forme.ru:443#@OutlineReleasedKey
-hysteria2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@cli3495.de2-vk6.wcloud.su:443?sni=cli3495.de2-vk6.wcloud.su&fm=%7B#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
-hysteria2://7e3b4184-f063-4625-8686-9f7ff82818b5@ee.chick-chirik.com:443/?sni=nl.chick-chirik.com&fm=%7B%22quicParams%22%3A%7B%22debug%22%3Afalse%2C%22congestion%22%3A%22bbr%22%7D%7D#🇸🇨
+hysteria2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@cli3495.de2-vk6.wcloud.su:443?sni=cli3495.de2-vk6.wcloud.su&fm={#Бесплатный
+hysteria2://7f4686f2-2a5e-4eb7-971e-0b7404a742f1@77.73.70.123:443?sni=ru5.rapiragroup.top&alpn=h3#🇫🇮
 hysteria2://98dbcab7-e4e4-482e-bdf2-8da003bf11d4@berlin.stopurban.ru:443?insecure=1&sni=berlin.stopurban.ru&alpn=h3#🇺🇸
 hysteria2://BWAFlp8g53@hys28.wba-pn.ru:443?insecure=1#NL
 hysteria2://CnVfXXvMzh@hys13.wba-pn.ru:443?insecure=1&sni=hys13.wba-pn.ru#NL
@@ -11,8 +10,5 @@ hysteria2://EkF2Yw0Lc7@hys34.wba-pn.ru:443?insecure=1&sni=hys34.wba-pn.ru#NL
 hysteria2://GSPOBvG-ZwYcBFMr0ekFGO_Zga3wK6v_@hy2-latvia2.unlimited-access.ru:443?sni=hy2-latvia2.unlimited-access.ru#LV
 hysteria2://OD6gGbGU9a@hys26.wba-pn.ru:443?sni=hys26.wba-pn.ru#NL
 hysteria2://oCYFcbOo8s@hys22.wba-pn.ru:443?sni=hys22.wba-pn.ru#[🛜]
-hysteria2://sOiWCQ2AdIV0OWNuqQVyWp4JZnRxdyLROSjX@31.76.71.63:443/?insecure=1&sni=cabinet.wwwinternetvideo.click#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF
-hysteria2://umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx@144.31.93.173:443/?insecure=1&sni=germany1.h2corp.local#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF
 hysteria2://wrSuBorIlf@hys9.wba-pn.ru:443?insecure=1#NL
-ss://06e4425e-a8cb-4b63-929f-2105604ab0a9@45.67.215.218:443/?type=ws&encryption=none&flow=&host=dse.bgm2024.us.kg&path=%2F%3Fed%3D2560&security=tls&sni=dse.bgm2024.us.kg#%40Hope_Net-join-us-on-Telegram
-vless://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@cli3211.ch2-dlw31.wcloud.su:8443?type=grpc&security=tls&encryption=none&sni=cli3211.ch2-dlw31.wcloud.su&fp=chrome&alpn=h2&serviceName=grpc&mode=gun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
+ss://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-7.worlds-aii-agents.com:443?security=reality&encryption=none&pbk=GnIV0KVHckubDw_zB4XSHByKPfH6sj_ojBmCYtF-KGk&headerType=&fp=randomized&type=tcp&flow=xtls-rprx-vision&sni=assets-sh-7.worlds-aii-agents.com&sid=05c64cfb7602db7f#REALITY|US🇺🇸
