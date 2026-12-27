@@ -1,7 +1,5 @@
 hy2://rstnnl2705:56Uhk1CcaR5mCmGpaN0AsOAmRscZSIaM@musicclips.videolinks.ru:8443/?insecure=1&sni=musicclips.videolinks.ru&obfs=salamander&obfs-password=hH0l2Acqz3RtodoSCNCpNJqDSZtp4Qw#%F0%9F%94%8A58%40oneclickvpnkeys
-hysteria2://033dc6b532@77.232.139.128:11592/?sni=srv-8718e6.frd21.ru#@meliproxyy
 hysteria2://042a1881-44e4-4781-bd40-bf75164faf4f@germany1.noesissite.ru:443?sni=germany1.noesissite.ru&insecure=0&allowInsecure=0#%20By%20EbraSha%20%F0%9F%A6%82
-hysteria2://3b798d23-09bc-4f07-8029-9aa7aca6adf7@45.88.176.116:40448?sni=nl.originpull.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Shibuya%20City%20%7C%20%5BBL%5D
 hysteria2://48139d20-931e-4e2b-83f5-8ea97d226c18@aestheticperforator.ru:8443?sni=aestheticperforator.ru&insecure=0&allowInsecure=0#%F0%9F%87%B8%F0%9F%87%AA%E7%91%9E%E5%85%B8%20baidu365.org%2013.26MB%2Fs
 hysteria2://BWAFlp8g53@hys28.wba-pn.ru:443?insecure=1#NL
 hysteria2://CnVfXXvMzh@hys13.wba-pn.ru:443?insecure=1&sni=hys13.wba-pn.ru#NL
@@ -13,5 +11,4 @@ hysteria2://hy-20261223062921-93768d54:k5V4UHY2DYOQ_2tUgrW75bGS9B_O7wOv3rHz3MwzJ
 hysteria2://hy-20261223062921-c0c0dfb3%3AKJI6QxSNrQ8Lkze-fq0-iIRUHSsmfJkGvuDAhlo1DLk@hy2-us.tofreedom.ru:1935?alpn=h3&sni=hy2-us.tofreedom.ru#@Ariston_ch-370ms
 hysteria2://hy-20261223062921-cb3154e2:dpMD1ILaQz8yfJrIZJKAadjRdeulnXDELGLSjkHIMRM@ildefrance2.tofreedom.ru:1935?sni=ildefrance2.tofreedom.ru#%40happ_tmn
 hysteria2://oCYFcbOo8s@hys22.wba-pn.ru:443?sni=hys22.wba-pn.ru#NL
-hysteria2://sOiWCQ2AdIV0OWNuqQVyWp4JZnRxdyLROSjX@31.76.71.63:443/?insecure=1&sni=cabinet.wwwinternetvideo.click#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20327266
 hysteria2://wrSuBorIlf@hys9.wba-pn.ru:443?insecure=1#NL
